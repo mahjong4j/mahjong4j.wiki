@@ -17,12 +17,12 @@
 TODO:詳細ページ
 
 # 全体の構成
-org.mahjong4j
-|-hands 手牌に関するパッケージ
-|-tile 麻雀牌に関するパyakumanッケージ
-|-yaku 役判定クラスのパッケージ
-| |-normals 通常役の判定クラスのパッケージ
-| |- 役満の判定クラスのパッケージ
--Mahjong.java 役判定のまとめる役目
--Mahjong4jYakuConfig.java どの役を採用するかを決めます
--XXXException.java 麻雀のルールと照らしあわせてありえない状況の場合投げられます
+org.mahjong4j<br>
+|-hands 手牌に関するパッケージ<br>
+|-tile 麻雀牌に関するパyakumanッケージ<br>
+|-yaku 役判定クラスのパッケージ<br>
+|  |-normals 通常役の判定クラスのパッケージ<br>
+|  |- 役満の判定クラスのパッケージ<br>
+-Mahjong.java 役判定のまとめる役目<br>
+-Mahjong4jYakuConfig.java どの役を採用するかを決めます<br>
+-XXXException.java 麻雀のルールと照らしあわせてありえない状況の場合投げられます<br>
